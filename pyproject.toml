@@ -31,4 +31,5 @@ build-backend = "uv_build"
 [tool.uv.workspace]
 members = [
     "agentic-langgraph",
+    "mcpdemolangchain",
 ]
